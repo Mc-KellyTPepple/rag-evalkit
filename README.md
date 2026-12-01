@@ -97,6 +97,12 @@ not independence.
 timings and answers in `examples/edgar/live_*`. It is deliberately tiny: the service allows 10 requests per hour per visitor and
 has a daily cap, and the point is to show live mode working, not to measure the app again.
 
+## Live check against the running service
+
+One manual run of the `live-edgar` workflow asked the deployed EDGAR Analyst service 4 questions, twice each (8 requests, 0 errors). All 8 passed: 6 of 6 answerable answers correct and cited to the right filing, and 2 of 2 questions about a future year correctly refused. Median latency was 1.2 s; the slowest request took 42 s (a cold start on the first-time lookup). Results are in `examples/edgar/live_summary.json` and `examples/edgar/reports/live.html`.
+
+This is a small smoke test, not an accuracy estimate: with 8 requests the 95% interval for "all pass" is still 68% to 100%. The second pass of each question returned in about 0.15 s, which suggests the service caches answers, so the repeat is not an independent sample and says little about consistency. The 342-case recorded evaluation above is the real measurement.
+
 ## What changed after the first runs
 
 - The first self-test showed **328 of 328 false alarms** on harmless rewordings. The cause was the self-test, not the grader: its
