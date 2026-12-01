@@ -7,7 +7,7 @@ name = "rag-evalkit"
 version = "0.1.0"
 description = "Honest, dependency-free evaluation for question-answering and RAG apps: correctness, refusals, citations, consistency and regressions, with failure examples."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 dependencies = []
 

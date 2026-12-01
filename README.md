@@ -10,7 +10,7 @@ reports, with confidence intervals and real failure examples:
 - **Regressions**: a paired comparison of two runs, with an exact sign test, listing the cases that got worse
 - **A self-test of the evaluator itself**: it plants known faults into answers and counts how many it catches
 
-Standard library only (Python 3.9+). Nothing to install, no API key, no model calls: the checks are deterministic rules.
+Standard library only (Python 3.10+, tested on 3.10, 3.12 and 3.13). Nothing to install, no API key, no model calls: the checks are deterministic rules.
 
 ```bash
 pip install .            # or run from a checkout with PYTHONPATH=src
