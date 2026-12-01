@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-evalkit"
+version = "0.1.0"
+description = "Honest, dependency-free evaluation for question-answering and RAG apps: correctness, refusals, citations, consistency and regressions, with failure examples."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+evalkit = "evalkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

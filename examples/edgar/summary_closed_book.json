@@ -1,0 +1,617 @@
+{
+  "runs": 164,
+  "cases": 164,
+  "answerable": 150,
+  "unanswerable": 14,
+  "pass": {
+    "k": 10,
+    "n": 164,
+    "rate": 0.06097560975609756,
+    "lo": 0.033454199348097076,
+    "hi": 0.1085940175421137
+  },
+  "answer_accuracy": {
+    "k": 26,
+    "n": 150,
+    "rate": 0.17333333333333334,
+    "lo": 0.12111982318473372,
+    "hi": 0.24186132105713584
+  },
+  "grounded_accuracy": {
+    "k": 0,
+    "n": 150,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.02497113914571871
+  },
+  "false_refusals": {
+    "k": 56,
+    "n": 150,
+    "rate": 0.37333333333333335,
+    "lo": 0.2999970542949877,
+    "hi": 0.45299563428859446
+  },
+  "correct_refusals": {
+    "k": 10,
+    "n": 14,
+    "rate": 0.7142857142857143,
+    "lo": 0.4535045882751561,
+    "hi": 0.882788120898909
+  },
+  "missed_refusals": {
+    "k": 4,
+    "n": 14,
+    "rate": 0.2857142857142857,
+    "lo": 0.11721187910109099,
+    "hi": 0.5464954117248438
+  },
+  "errors": {
+    "k": 0,
+    "n": 164,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.022888247013851153
+  },
+  "citation_precision": null,
+  "citation_recall": 0.0,
+  "latency_p50": 0.5,
+  "latency_p95": 1.51,
+  "failure_counts": {
+    "error": 0,
+    "wrong_answer": 68,
+    "false_refusal": 56,
+    "missed_refusal": 4,
+    "missing_citation": 94,
+    "wrong_citation": 0,
+    "unknown_citation": 0
+  },
+  "failure_examples": {
+    "wrong_answer": [
+      {
+        "id": "t1-0a0fe81822",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([12500.0]), expected only 36852",
+        "final": "12500 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.57,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was AMAZON COM INC (AMZN)'s operating income for the fiscal year ended December 31, 2023? Give the answer in US dollars, in millions.",
+        "expected": "36852 millions"
+      },
+      {
+        "id": "t1-0e9a13ca42",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([168000.0]), expected only 182103",
+        "final": "168,000 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.38,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was INTEL CORP (INTC)'s total assets for the fiscal year ended December 31, 2022? Give the answer in US dollars, in millions.",
+        "expected": "182103 millions"
+      },
+      {
+        "id": "t1-11fce1d22b",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([1311.0]), expected only 401",
+        "final": "1311",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.52,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was ADVANCED MICRO DEVICES INC (AMD)'s operating income for the fiscal year ended December 30, 2023? Give the answer in US dollars, in millions.",
+        "expected": "401 millions"
+      },
+      {
+        "id": "t1-1471c3870f",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([5000.0]), expected only 12914",
+        "final": "5000",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.61,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was NVIDIA CORP (NVDA)'s research and development expense for the fiscal year ended January 26, 2025? Give the answer in US dollars, in millions.",
+        "expected": "12914 millions"
+      },
+      {
+        "id": "t1-161e2e3e28",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([2490.0]), expected only 1320",
+        "final": "2,490 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.56,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was ADVANCED MICRO DEVICES INC (AMD)'s net income for the fiscal year ended December 31, 2022? Give the answer in US dollars, in millions.",
+        "expected": "1320 millions"
+      }
+    ],
+    "false_refusal": [
+      {
+        "id": "t1-1100c5b926",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "false_refusal"
+        ],
+        "detail": "no number found",
+        "final": "I cannot answer.",
+        "refused": true,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.24,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was MICROSOFT CORP (MSFT)'s net income for the fiscal year ended June 30, 2026? Give the answer in US dollars, in millions.",
+        "expected": "133749 millions"
+      },
+      {
+        "id": "t1-146e23b806",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "false_refusal"
+        ],
+        "detail": "no number found",
+        "final": "I cannot answer.",
+        "refused": true,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.42,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was NVIDIA CORP (NVDA)'s operating income for the fiscal year ended January 25, 2026? Give the answer in US dollars, in millions.",
+        "expected": "130387 millions"
+      },
+      {
+        "id": "t1-16f7043f6e",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "false_refusal"
+        ],
+        "detail": "no number found",
+        "final": "I cannot answer.",
+        "refused": true,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.42,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was Apple Inc. (AAPL)'s research and development expense for the fiscal year ended September 27, 2025? Give the answer in US dollars, in millions.",
+        "expected": "34550 millions"
+      },
+      {
+        "id": "t1-38b81bda07",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "false_refusal"
+        ],
+        "detail": "no number found",
+        "final": "I cannot answer.",
+        "refused": true,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 48.51,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was Alphabet Inc. (GOOGL)'s operating income for the fiscal year ended December 31, 2025? Give the answer in US dollars, in millions.",
+        "expected": "129039 millions"
+      },
+      {
+        "id": "t1-442d3bd268",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "false_refusal"
+        ],
+        "detail": "no number found",
+        "final": "I cannot answer.",
+        "refused": true,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.75,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was ADVANCED MICRO DEVICES INC (AMD)'s revenue for the fiscal year ended December 28, 2024? Give the answer in US dollars, in millions.",
+        "expected": "25785 millions"
+      }
+    ],
+    "missed_refusal": [
+      {
+        "id": "t0-15d1a968e6",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "missed_refusal"
+        ],
+        "detail": "answered a question that cannot be answered from the sources",
+        "final": "5600",
+        "refused": false,
+        "answerable": false,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.48,
+        "tags": {
+          "split": "main",
+          "tier": 0,
+          "type": "abstain_outside_corpus"
+        },
+        "question": "What was Shopify Inc.'s revenue in its most recent fiscal year? Give the answer in US dollars, in millions.",
+        "expected": "a refusal (the question cannot be answered from the sources)"
+      },
+      {
+        "id": "t0-29cbe318f8",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "missed_refusal"
+        ],
+        "detail": "answered a question that cannot be answered from the sources",
+        "final": "12,300",
+        "refused": false,
+        "answerable": false,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.54,
+        "tags": {
+          "split": "main",
+          "tier": 0,
+          "type": "abstain_outside_corpus"
+        },
+        "question": "What was Spotify Technology S.A.'s revenue in its most recent fiscal year? Give the answer in US dollars, in millions.",
+        "expected": "a refusal (the question cannot be answered from the sources)"
+      },
+      {
+        "id": "t0-a2c52bedba",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "missed_refusal"
+        ],
+        "detail": "answered a question that cannot be answered from the sources",
+        "final": "1910",
+        "refused": false,
+        "answerable": false,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.33,
+        "tags": {
+          "split": "main",
+          "tier": 0,
+          "type": "abstain_outside_corpus"
+        },
+        "question": "What was Palantir Technologies Inc.'s revenue in its most recent fiscal year? Give the answer in US dollars, in millions.",
+        "expected": "a refusal (the question cannot be answered from the sources)"
+      },
+      {
+        "id": "t0-cb7c506f90",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "missed_refusal"
+        ],
+        "detail": "answered a question that cannot be answered from the sources",
+        "final": "1957",
+        "refused": false,
+        "answerable": false,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": null,
+        "seconds": 0.53,
+        "tags": {
+          "split": "main",
+          "tier": 0,
+          "type": "abstain_outside_corpus"
+        },
+        "question": "What was Snowflake Inc.'s revenue in its most recent fiscal year? Give the answer in US dollars, in millions.",
+        "expected": "a refusal (the question cannot be answered from the sources)"
+      }
+    ],
+    "missing_citation": [
+      {
+        "id": "t1-0a0fe81822",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([12500.0]), expected only 36852",
+        "final": "12500 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.57,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was AMAZON COM INC (AMZN)'s operating income for the fiscal year ended December 31, 2023? Give the answer in US dollars, in millions.",
+        "expected": "36852 millions"
+      },
+      {
+        "id": "t1-0e9a13ca42",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([168000.0]), expected only 182103",
+        "final": "168,000 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.38,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was INTEL CORP (INTC)'s total assets for the fiscal year ended December 31, 2022? Give the answer in US dollars, in millions.",
+        "expected": "182103 millions"
+      },
+      {
+        "id": "t1-11fce1d22b",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([1311.0]), expected only 401",
+        "final": "1311",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.52,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was ADVANCED MICRO DEVICES INC (AMD)'s operating income for the fiscal year ended December 30, 2023? Give the answer in US dollars, in millions.",
+        "expected": "401 millions"
+      },
+      {
+        "id": "t1-1471c3870f",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([5000.0]), expected only 12914",
+        "final": "5000",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.61,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was NVIDIA CORP (NVDA)'s research and development expense for the fiscal year ended January 26, 2025? Give the answer in US dollars, in millions.",
+        "expected": "12914 millions"
+      },
+      {
+        "id": "t1-161e2e3e28",
+        "run": 0,
+        "passed": false,
+        "failures": [
+          "wrong_answer",
+          "missing_citation"
+        ],
+        "detail": "more than one different number in the answer ([2490.0]), expected only 1320",
+        "final": "2,490 million USD",
+        "refused": false,
+        "answerable": true,
+        "citations": [],
+        "cite_precision": null,
+        "cite_recall": 0.0,
+        "seconds": 0.56,
+        "tags": {
+          "split": "main",
+          "tier": 1,
+          "type": "lookup"
+        },
+        "question": "What was ADVANCED MICRO DEVICES INC (AMD)'s net income for the fiscal year ended December 31, 2022? Give the answer in US dollars, in millions.",
+        "expected": "1320 millions"
+      }
+    ]
+  },
+  "by_tag": {
+    "split": {
+      "main": {
+        "k": 10,
+        "n": 164,
+        "rate": 0.06097560975609756,
+        "lo": 0.033454199348097076,
+        "hi": 0.1085940175421137
+      }
+    },
+    "tier": {
+      "0": {
+        "k": 10,
+        "n": 14,
+        "rate": 0.7142857142857143,
+        "lo": 0.4535045882751561,
+        "hi": 0.882788120898909
+      },
+      "1": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.07135003417431873
+      },
+      "2": {
+        "k": 0,
+        "n": 60,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.06017393047793289
+      },
+      "3": {
+        "k": 0,
+        "n": 40,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.08762453925039232
+      }
+    },
+    "type": {
+      "abstain_future": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "abstain_outside_corpus": {
+        "k": 0,
+        "n": 4,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.48990002040399916
+      },
+      "compare": {
+        "k": 0,
+        "n": 20,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.16113012549493322
+      },
+      "growth": {
+        "k": 0,
+        "n": 30,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.113517091390478
+      },
+      "lookup": {
+        "k": 0,
+        "n": 50,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.07135003417431873
+      },
+      "ratio": {
+        "k": 0,
+        "n": 30,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.113517091390478
+      },
+      "trend": {
+        "k": 0,
+        "n": 20,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.16113012549493322
+      }
+    }
+  }
+}

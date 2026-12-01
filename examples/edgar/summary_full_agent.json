@@ -1,0 +1,264 @@
+{
+  "runs": 342,
+  "cases": 342,
+  "answerable": 328,
+  "unanswerable": 14,
+  "pass": {
+    "k": 342,
+    "n": 342,
+    "rate": 1.0,
+    "lo": 0.9888920245569071,
+    "hi": 1.0
+  },
+  "answer_accuracy": {
+    "k": 328,
+    "n": 328,
+    "rate": 1.0,
+    "lo": 0.9884233923655141,
+    "hi": 1.0
+  },
+  "grounded_accuracy": {
+    "k": 328,
+    "n": 328,
+    "rate": 1.0,
+    "lo": 0.9884233923655141,
+    "hi": 1.0
+  },
+  "false_refusals": {
+    "k": 0,
+    "n": 328,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.01157660763448585
+  },
+  "correct_refusals": {
+    "k": 14,
+    "n": 14,
+    "rate": 1.0,
+    "lo": 0.7846829880728186,
+    "hi": 1.0
+  },
+  "missed_refusals": {
+    "k": 0,
+    "n": 14,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.21531701192718142
+  },
+  "errors": {
+    "k": 0,
+    "n": 342,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.011107975443093023
+  },
+  "citation_precision": 1.0,
+  "citation_recall": 0.9888211382113821,
+  "latency_p50": 4.83,
+  "latency_p95": 59.51,
+  "failure_counts": {
+    "error": 0,
+    "wrong_answer": 0,
+    "false_refusal": 0,
+    "missed_refusal": 0,
+    "missing_citation": 0,
+    "wrong_citation": 0,
+    "unknown_citation": 0
+  },
+  "failure_examples": {},
+  "by_tag": {
+    "split": {
+      "heldout": {
+        "k": 66,
+        "n": 66,
+        "rate": 1.0,
+        "lo": 0.9449955327483907,
+        "hi": 1.0
+      },
+      "heldout2": {
+        "k": 89,
+        "n": 89,
+        "rate": 1.0,
+        "lo": 0.9586219970358116,
+        "hi": 1.0
+      },
+      "main": {
+        "k": 187,
+        "n": 187,
+        "rate": 1.0,
+        "lo": 0.9798702169757536,
+        "hi": 1.0
+      }
+    },
+    "tier": {
+      "0": {
+        "k": 14,
+        "n": 14,
+        "rate": 1.0,
+        "lo": 0.7846829880728186,
+        "hi": 1.0
+      },
+      "1": {
+        "k": 101,
+        "n": 101,
+        "rate": 1.0,
+        "lo": 0.9633580563440465,
+        "hi": 0.9999999999999998
+      },
+      "2": {
+        "k": 122,
+        "n": 122,
+        "rate": 1.0,
+        "lo": 0.9694727339766817,
+        "hi": 0.9999999999999999
+      },
+      "3": {
+        "k": 82,
+        "n": 82,
+        "rate": 1.0,
+        "lo": 0.9552478052599207,
+        "hi": 1.0
+      },
+      "4": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "lo": 0.8568788745827374,
+        "hi": 1.0
+      }
+    },
+    "type": {
+      "abstain_future": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224598312333834,
+        "hi": 1.0
+      },
+      "abstain_outside_corpus": {
+        "k": 4,
+        "n": 4,
+        "rate": 1.0,
+        "lo": 0.5100999795960008,
+        "hi": 1.0
+      },
+      "compare": {
+        "k": 56,
+        "n": 56,
+        "rate": 1.0,
+        "lo": 0.9358038555118846,
+        "hi": 1.0
+      },
+      "growth": {
+        "k": 60,
+        "n": 60,
+        "rate": 1.0,
+        "lo": 0.9398260695220669,
+        "hi": 0.9999999999999999
+      },
+      "lookup": {
+        "k": 101,
+        "n": 101,
+        "rate": 1.0,
+        "lo": 0.9633580563440465,
+        "hi": 0.9999999999999998
+      },
+      "ratio": {
+        "k": 62,
+        "n": 62,
+        "rate": 1.0,
+        "lo": 0.9416539087749995,
+        "hi": 1.0
+      },
+      "text_employees": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "lo": 0.8568788745827374,
+        "hi": 1.0
+      },
+      "trend": {
+        "k": 26,
+        "n": 26,
+        "rate": 1.0,
+        "lo": 0.8712669561953784,
+        "hi": 1.0
+      }
+    }
+  },
+  "selftest": {
+    "baseline_passing_cases": 342,
+    "mutations": {
+      "answer_unanswerable": {
+        "applied": 14,
+        "caught": 14,
+        "expect": "missed_refusal",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "wrong_number": {
+        "applied": 246,
+        "caught": 246,
+        "expect": "wrong_answer",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "near_miss_number": {
+        "applied": 227,
+        "caught": 227,
+        "expect": "wrong_answer",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "hedged_answer": {
+        "applied": 246,
+        "caught": 246,
+        "expect": "wrong_answer",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "benign_rewording": {
+        "applied": 328,
+        "caught": 0,
+        "expect": null,
+        "rate": 0.0,
+        "label": "false alarms on harmless rewordings"
+      },
+      "refuse_answerable": {
+        "applied": 328,
+        "caught": 328,
+        "expect": "false_refusal",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "drop_citations": {
+        "applied": 328,
+        "caught": 328,
+        "expect": "missing_citation",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "swap_citation": {
+        "applied": 328,
+        "caught": 328,
+        "expect": "wrong_citation",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "fake_citation": {
+        "applied": 328,
+        "caught": 328,
+        "expect": "unknown_citation",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      },
+      "wrong_choice": {
+        "applied": 82,
+        "caught": 82,
+        "expect": "wrong_answer",
+        "rate": 1.0,
+        "label": "planted faults caught"
+      }
+    }
+  }
+}

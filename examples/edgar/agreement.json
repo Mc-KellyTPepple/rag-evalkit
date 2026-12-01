@@ -1,0 +1,12 @@
+{
+  "full_agent": {
+    "cases": 342,
+    "agree": 342,
+    "disagree_ids": []
+  },
+  "closed_book": {
+    "cases": 164,
+    "agree": 164,
+    "disagree_ids": []
+  }
+}

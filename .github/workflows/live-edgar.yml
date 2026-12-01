@@ -1,0 +1,38 @@
+name: live-edgar
+# Manual only. Asks the live EDGAR Analyst service 4 questions twice (8 requests, under its 10 per hour limit),
+# grades the answers and commits the result. It never loops and never runs on a timer.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wake the service once (it sleeps when idle)
+        run: |
+          for i in 1 2 3 4 5 6; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 https://edgar-analyst.onrender.com/health || true)
+            echo "health: $code"; [ "$code" = "200" ] && break; sleep 20
+          done
+      - name: Ask, grade, report
+        run: |
+          E=examples/edgar
+          export PYTHONPATH=src
+          python -m evalkit run --dataset $E/live_sample.jsonl --endpoint https://edgar-analyst.onrender.com/ask \
+            --answer-path answer --citations-path sources --final-path final_answer \
+            --delay 8 --timeout 240 --repeat 2 --out $E/live_outputs.jsonl
+          python -m evalkit grade --dataset $E/live_sample.jsonl --outputs $E/live_outputs.jsonl --skip-missing \
+            --require-citations --strict-numbers --known-sources $E/known_sources.txt \
+            --title "EDGAR Analyst: live run" --json $E/live_summary.json --report $E/reports/live.html
+      - name: Commit the results
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add examples/edgar/live_outputs.jsonl examples/edgar/live_summary.json examples/edgar/reports/live.html
+          git commit -m "Live EDGAR run results" || echo "nothing to commit"
+          git pull --rebase -q && git push

@@ -1,0 +1,75 @@
+{
+  "baseline_passing_cases": 342,
+  "mutations": {
+    "answer_unanswerable": {
+      "applied": 14,
+      "caught": 14,
+      "expect": "missed_refusal",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "wrong_number": {
+      "applied": 246,
+      "caught": 246,
+      "expect": "wrong_answer",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "near_miss_number": {
+      "applied": 227,
+      "caught": 227,
+      "expect": "wrong_answer",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "hedged_answer": {
+      "applied": 246,
+      "caught": 246,
+      "expect": "wrong_answer",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "benign_rewording": {
+      "applied": 328,
+      "caught": 0,
+      "expect": null,
+      "rate": 0.0,
+      "label": "false alarms on harmless rewordings"
+    },
+    "refuse_answerable": {
+      "applied": 328,
+      "caught": 328,
+      "expect": "false_refusal",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "drop_citations": {
+      "applied": 328,
+      "caught": 328,
+      "expect": "missing_citation",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "swap_citation": {
+      "applied": 328,
+      "caught": 328,
+      "expect": "wrong_citation",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "fake_citation": {
+      "applied": 328,
+      "caught": 328,
+      "expect": "unknown_citation",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    },
+    "wrong_choice": {
+      "applied": 82,
+      "caught": 82,
+      "expect": "wrong_answer",
+      "rate": 1.0,
+      "label": "planted faults caught"
+    }
+  }
+}
