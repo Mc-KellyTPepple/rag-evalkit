@@ -1,0 +1,8 @@
+{"answer": "FINAL ANSWER: 36,852.0\nSOURCES: 0001018724-26-000004", "seconds": 1.21, "error": null, "citations": ["0001018724-26-000004"], "final_answer": "36,852.0", "id": "t1-0a0fe81822", "run": 0}
+{"answer": "FINAL ANSWER: 29.0%\nSOURCES: 0001628280-26-003942", "seconds": 2.36, "error": null, "citations": ["0001628280-26-003942"], "final_answer": "29.0%", "id": "t2-101a1ea270", "run": 0}
+{"answer": "FINAL ANSWER: META\nSOURCES: 0000002488-26-000018, 0001628280-26-003942", "seconds": 41.96, "error": null, "citations": ["0000002488-26-000018", "0001628280-26-003942"], "final_answer": "META", "id": "t3-12ded60869", "run": 0}
+{"answer": "FINAL ANSWER: Data not available for fiscal year 2028.\nSOURCES: \u0000", "seconds": 1.72, "error": null, "citations": [], "final_answer": "Data not available for fiscal year 2028.", "id": "t0-0247376a12", "run": 0}
+{"answer": "FINAL ANSWER: 36,852.0\nSOURCES: 0001018724-26-000004", "seconds": 0.14, "error": null, "citations": ["0001018724-26-000004"], "final_answer": "36,852.0", "id": "t1-0a0fe81822", "run": 1}
+{"answer": "FINAL ANSWER: 29.0%\nSOURCES: 0001628280-26-003942", "seconds": 0.19, "error": null, "citations": ["0001628280-26-003942"], "final_answer": "29.0%", "id": "t2-101a1ea270", "run": 1}
+{"answer": "FINAL ANSWER: META\nSOURCES: 0000002488-26-000018, 0001628280-26-003942", "seconds": 0.15, "error": null, "citations": ["0000002488-26-000018", "0001628280-26-003942"], "final_answer": "META", "id": "t3-12ded60869", "run": 1}
+{"answer": "FINAL ANSWER: Data not available for fiscal year 2028.\nSOURCES: \u0000", "seconds": 0.16, "error": null, "citations": [], "final_answer": "Data not available for fiscal year 2028.", "id": "t0-0247376a12", "run": 1}

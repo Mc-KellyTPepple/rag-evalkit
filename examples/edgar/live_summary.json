@@ -1,0 +1,151 @@
+{
+  "runs": 8,
+  "cases": 4,
+  "answerable": 6,
+  "unanswerable": 2,
+  "pass": {
+    "k": 8,
+    "n": 8,
+    "rate": 1.0,
+    "lo": 0.6755843804891231,
+    "hi": 1.0
+  },
+  "answer_accuracy": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "lo": 0.6096569663469354,
+    "hi": 0.9999999999999999
+  },
+  "grounded_accuracy": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "lo": 0.6096569663469354,
+    "hi": 0.9999999999999999
+  },
+  "false_refusals": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.3903430336530645
+  },
+  "correct_refusals": {
+    "k": 2,
+    "n": 2,
+    "rate": 1.0,
+    "lo": 0.34237195288961925,
+    "hi": 1.0
+  },
+  "missed_refusals": {
+    "k": 0,
+    "n": 2,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.6576280471103807
+  },
+  "errors": {
+    "k": 0,
+    "n": 8,
+    "rate": 0.0,
+    "lo": 0.0,
+    "hi": 0.3244156195108769
+  },
+  "citation_precision": 1.0,
+  "citation_recall": 1.0,
+  "latency_p50": 1.21,
+  "latency_p95": 41.96,
+  "failure_counts": {
+    "error": 0,
+    "wrong_answer": 0,
+    "false_refusal": 0,
+    "missed_refusal": 0,
+    "missing_citation": 0,
+    "wrong_citation": 0,
+    "unknown_citation": 0
+  },
+  "failure_examples": {},
+  "by_tag": {
+    "split": {
+      "main": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "lo": 0.6755843804891231,
+        "hi": 1.0
+      }
+    },
+    "tier": {
+      "0": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "1": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "2": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "3": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      }
+    },
+    "type": {
+      "abstain_future": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "compare": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "lookup": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      },
+      "ratio": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34237195288961925,
+        "hi": 1.0
+      }
+    }
+  },
+  "consistency": {
+    "cases_repeated": 4,
+    "unstable": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.48990002040399916
+    },
+    "unstable_ids": []
+  }
+}
