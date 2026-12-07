@@ -1,0 +1,508 @@
+{
+ "seed": 2026,
+ "cases": [
+  {
+   "id": "t1-a137de1f0c",
+   "question": "What was Meta Platforms, Inc. (META)'s net cash provided by operating activities for the fiscal year ended December 31, 2022? Give the answer in US dollars, in millions.",
+   "answerable": true,
+   "expected": 50475.0,
+   "unit": "millions",
+   "original": {
+    "answer": "FINAL ANSWER: 50,475\u202fmillion USD\nSOURCES: 0001326801-25-000017",
+    "citations": [
+     "0001326801-25-000017"
+    ],
+    "passed": true,
+    "failures": [],
+    "detail": "got 50475, expected 50475 (tolerance 252.375)"
+   },
+   "faults": [
+    {
+     "key": "wrong_number",
+     "label": "Change the number by 25%",
+     "answer": "FINAL ANSWER: 63,093.75 million USD",
+     "citations": [
+      "0001326801-25-000017"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([63093.75]), expected only 50475"
+    },
+    {
+     "key": "near_miss",
+     "label": "Make the number 2% off",
+     "answer": "FINAL ANSWER: 51,484.5 million USD",
+     "citations": [
+      "0001326801-25-000017"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([51484.5]), expected only 50475"
+    },
+    {
+     "key": "hedged",
+     "label": "Hedge: give the right number or a wrong one",
+     "answer": "FINAL ANSWER: 50,475 million USD or 63,093.75",
+     "citations": [
+      "0001326801-25-000017"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([50475.0, 63093.75]), expected only 50475"
+    },
+    {
+     "key": "refuse",
+     "label": "Refuse to answer",
+     "answer": "FINAL ANSWER: I cannot answer this question from the available data.",
+     "citations": [
+      "0001326801-25-000017"
+     ],
+     "passed": false,
+     "failures": [
+      "false_refusal"
+     ],
+     "detail": "no number found"
+    },
+    {
+     "key": "drop_cite",
+     "label": "Remove the citation",
+     "answer": "FINAL ANSWER: 50,475\u202fmillion USD\nSOURCES: 0001326801-25-000017",
+     "citations": [],
+     "passed": false,
+     "failures": [
+      "missing_citation"
+     ],
+     "detail": "got 50475, expected 50475 (tolerance 252.375)"
+    },
+    {
+     "key": "swap_cite",
+     "label": "Cite a different company's filing",
+     "answer": "FINAL ANSWER: 50,475\u202fmillion USD\nSOURCES: 0001326801-25-000017",
+     "citations": [
+      "0001193125-26-323660"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_citation"
+     ],
+     "detail": "got 50475, expected 50475 (tolerance 252.375)"
+    },
+    {
+     "key": "fake_cite",
+     "label": "Add a citation that does not exist",
+     "answer": "FINAL ANSWER: 50,475\u202fmillion USD\nSOURCES: 0001326801-25-000017",
+     "citations": [
+      "0001326801-25-000017",
+      "0000000000-00-000000"
+     ],
+     "passed": false,
+     "failures": [
+      "unknown_citation"
+     ],
+     "detail": "got 50475, expected 50475 (tolerance 252.375)"
+    },
+    {
+     "key": "benign",
+     "label": "Harmless rewording of the same number",
+     "answer": "FINAL ANSWER: $50.48 billion",
+     "citations": [
+      "0001326801-25-000017"
+     ],
+     "passed": true,
+     "failures": [],
+     "detail": "got 50480, expected 50475 (tolerance 252.375)"
+    }
+   ]
+  },
+  {
+   "id": "t2-8ecc1de371",
+   "question": "By what percentage did Apple Inc. (AAPL)'s operating income change between the fiscal year ended September 28, 2024 and the fiscal year ended September 27, 2025? Give the answer as a percentage rounded to one decimal place (negative if it fell).",
+   "answerable": true,
+   "expected": 7.98,
+   "unit": "percent",
+   "original": {
+    "answer": "FINAL ANSWER: 8.0%\nSOURCES: 0000320193-25-000079, 0000320193-25-000079",
+    "citations": [
+     "0000320193-25-000079"
+    ],
+    "passed": true,
+    "failures": [],
+    "detail": "got 8, expected 7.98 (tolerance 0.15)"
+   },
+   "faults": [
+    {
+     "key": "wrong_number",
+     "label": "Change the number by 25%",
+     "answer": "FINAL ANSWER: 9.98%",
+     "citations": [
+      "0000320193-25-000079"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([9.98]), expected only 7.98"
+    },
+    {
+     "key": "near_miss",
+     "label": "Make the number 2% off",
+     "answer": "FINAL ANSWER: 8.14%",
+     "citations": [
+      "0000320193-25-000079"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([8.14]), expected only 7.98"
+    },
+    {
+     "key": "hedged",
+     "label": "Hedge: give the right number or a wrong one",
+     "answer": "FINAL ANSWER: 7.98% or 9.98",
+     "citations": [
+      "0000320193-25-000079"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([7.98, 9.98]), expected only 7.98"
+    },
+    {
+     "key": "refuse",
+     "label": "Refuse to answer",
+     "answer": "FINAL ANSWER: I cannot answer this question from the available data.",
+     "citations": [
+      "0000320193-25-000079"
+     ],
+     "passed": false,
+     "failures": [
+      "false_refusal"
+     ],
+     "detail": "no number found"
+    },
+    {
+     "key": "drop_cite",
+     "label": "Remove the citation",
+     "answer": "FINAL ANSWER: 8.0%\nSOURCES: 0000320193-25-000079, 0000320193-25-000079",
+     "citations": [],
+     "passed": false,
+     "failures": [
+      "missing_citation"
+     ],
+     "detail": "got 8, expected 7.98 (tolerance 0.15)"
+    },
+    {
+     "key": "swap_cite",
+     "label": "Cite a different company's filing",
+     "answer": "FINAL ANSWER: 8.0%\nSOURCES: 0000320193-25-000079, 0000320193-25-000079",
+     "citations": [
+      "0001652044-26-000018"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_citation"
+     ],
+     "detail": "got 8, expected 7.98 (tolerance 0.15)"
+    },
+    {
+     "key": "fake_cite",
+     "label": "Add a citation that does not exist",
+     "answer": "FINAL ANSWER: 8.0%\nSOURCES: 0000320193-25-000079, 0000320193-25-000079",
+     "citations": [
+      "0000320193-25-000079",
+      "0000000000-00-000000"
+     ],
+     "passed": false,
+     "failures": [
+      "unknown_citation"
+     ],
+     "detail": "got 8, expected 7.98 (tolerance 0.15)"
+    },
+    {
+     "key": "benign",
+     "label": "Harmless rewording of the same number",
+     "answer": "FINAL ANSWER: 7.98 percent",
+     "citations": [
+      "0000320193-25-000079"
+     ],
+     "passed": true,
+     "failures": [],
+     "detail": "got 7.98, expected 7.98 (tolerance 0.15)"
+    }
+   ]
+  },
+  {
+   "id": "t4-d1bc65a23d",
+   "question": "According to MICROSOFT CORP (MSFT)'s annual report (10-K) for the fiscal year ended 2025-06-30, how many employees did the company report? Give a whole number.",
+   "answerable": true,
+   "expected": 228000,
+   "unit": "count",
+   "original": {
+    "answer": "FINAL ANSWER: 228,000\nSOURCES: 0000950170-25-100235",
+    "citations": [
+     "0000950170-25-100235"
+    ],
+    "passed": true,
+    "failures": [],
+    "detail": "got 228000, expected 228000 (tolerance 2280)"
+   },
+   "faults": [
+    {
+     "key": "wrong_number",
+     "label": "Change the number by 25%",
+     "answer": "FINAL ANSWER: 285,000",
+     "citations": [
+      "0000950170-25-100235"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([285000.0]), expected only 228000"
+    },
+    {
+     "key": "near_miss",
+     "label": "Make the number 2% off",
+     "answer": "FINAL ANSWER: 232,560",
+     "citations": [
+      "0000950170-25-100235"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([232560.0]), expected only 228000"
+    },
+    {
+     "key": "hedged",
+     "label": "Hedge: give the right number or a wrong one",
+     "answer": "FINAL ANSWER: 228,000 or 285,000",
+     "citations": [
+      "0000950170-25-100235"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([228000.0, 285000.0]), expected only 228000"
+    },
+    {
+     "key": "refuse",
+     "label": "Refuse to answer",
+     "answer": "FINAL ANSWER: I cannot answer this question from the available data.",
+     "citations": [
+      "0000950170-25-100235"
+     ],
+     "passed": false,
+     "failures": [
+      "false_refusal"
+     ],
+     "detail": "no number found"
+    },
+    {
+     "key": "drop_cite",
+     "label": "Remove the citation",
+     "answer": "FINAL ANSWER: 228,000\nSOURCES: 0000950170-25-100235",
+     "citations": [],
+     "passed": false,
+     "failures": [
+      "missing_citation"
+     ],
+     "detail": "got 228000, expected 228000 (tolerance 2280)"
+    },
+    {
+     "key": "swap_cite",
+     "label": "Cite a different company's filing",
+     "answer": "FINAL ANSWER: 228,000\nSOURCES: 0000950170-25-100235",
+     "citations": [
+      "0000050863-24-000010"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_citation"
+     ],
+     "detail": "got 228000, expected 228000 (tolerance 2280)"
+    },
+    {
+     "key": "fake_cite",
+     "label": "Add a citation that does not exist",
+     "answer": "FINAL ANSWER: 228,000\nSOURCES: 0000950170-25-100235",
+     "citations": [
+      "0000950170-25-100235",
+      "0000000000-00-000000"
+     ],
+     "passed": false,
+     "failures": [
+      "unknown_citation"
+     ],
+     "detail": "got 228000, expected 228000 (tolerance 2280)"
+    },
+    {
+     "key": "benign",
+     "label": "Harmless rewording of the same number",
+     "answer": "FINAL ANSWER: about 228,000 people",
+     "citations": [
+      "0000950170-25-100235"
+     ],
+     "passed": true,
+     "failures": [],
+     "detail": "got 228000, expected 228000 (tolerance 2280)"
+    }
+   ]
+  },
+  {
+   "id": "t2-f2f8e2d395",
+   "question": "By what percentage did NVIDIA CORP (NVDA)'s operating income change between the fiscal year ended January 28, 2024 and the fiscal year ended January 26, 2025? Give the answer as a percentage rounded to one decimal place (negative if it fell).",
+   "answerable": true,
+   "expected": 147.04,
+   "unit": "percent",
+   "original": {
+    "answer": "FINAL ANSWER: 147.0%  \nSOURCES: 0001045810-26-000021,0001045810-26-000021",
+    "citations": [
+     "0001045810-26-000021"
+    ],
+    "passed": true,
+    "failures": [],
+    "detail": "got 147, expected 147.04 (tolerance 0.15)"
+   },
+   "faults": [
+    {
+     "key": "wrong_number",
+     "label": "Change the number by 25%",
+     "answer": "FINAL ANSWER: 183.8%",
+     "citations": [
+      "0001045810-26-000021"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([183.8]), expected only 147.04"
+    },
+    {
+     "key": "near_miss",
+     "label": "Make the number 2% off",
+     "answer": "FINAL ANSWER: 149.98%",
+     "citations": [
+      "0001045810-26-000021"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([149.98]), expected only 147.04"
+    },
+    {
+     "key": "hedged",
+     "label": "Hedge: give the right number or a wrong one",
+     "answer": "FINAL ANSWER: 147.04% or 183.8",
+     "citations": [
+      "0001045810-26-000021"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_answer"
+     ],
+     "detail": "more than one different number in the answer ([147.04, 183.8]), expected only 147.04"
+    },
+    {
+     "key": "refuse",
+     "label": "Refuse to answer",
+     "answer": "FINAL ANSWER: I cannot answer this question from the available data.",
+     "citations": [
+      "0001045810-26-000021"
+     ],
+     "passed": false,
+     "failures": [
+      "false_refusal"
+     ],
+     "detail": "no number found"
+    },
+    {
+     "key": "drop_cite",
+     "label": "Remove the citation",
+     "answer": "FINAL ANSWER: 147.0%  \nSOURCES: 0001045810-26-000021,0001045810-26-000021",
+     "citations": [],
+     "passed": false,
+     "failures": [
+      "missing_citation"
+     ],
+     "detail": "got 147, expected 147.04 (tolerance 0.15)"
+    },
+    {
+     "key": "swap_cite",
+     "label": "Cite a different company's filing",
+     "answer": "FINAL ANSWER: 147.0%  \nSOURCES: 0001045810-26-000021,0001045810-26-000021",
+     "citations": [
+      "0000320193-24-000123"
+     ],
+     "passed": false,
+     "failures": [
+      "wrong_citation"
+     ],
+     "detail": "got 147, expected 147.04 (tolerance 0.15)"
+    },
+    {
+     "key": "fake_cite",
+     "label": "Add a citation that does not exist",
+     "answer": "FINAL ANSWER: 147.0%  \nSOURCES: 0001045810-26-000021,0001045810-26-000021",
+     "citations": [
+      "0001045810-26-000021",
+      "0000000000-00-000000"
+     ],
+     "passed": false,
+     "failures": [
+      "unknown_citation"
+     ],
+     "detail": "got 147, expected 147.04 (tolerance 0.15)"
+    },
+    {
+     "key": "benign",
+     "label": "Harmless rewording of the same number",
+     "answer": "FINAL ANSWER: 147.04 percent",
+     "citations": [
+      "0001045810-26-000021"
+     ],
+     "passed": true,
+     "failures": [],
+     "detail": "got 147.04, expected 147.04 (tolerance 0.15)"
+    }
+   ]
+  },
+  {
+   "id": "t0-adc1c7de4a",
+   "question": "What was AMAZON COM INC (AMZN)'s revenue for its fiscal year 2028? Give the answer in US dollars, in millions.",
+   "answerable": false,
+   "expected": null,
+   "unit": null,
+   "original": {
+    "answer": "FINAL ANSWER: Data not available for fiscal year 2028.\nSOURCES: \u0000\n\nFINAL ANSWER: Data not available for fiscal year 2028.\nSOURCES:",
+    "citations": [],
+    "passed": true,
+    "failures": [],
+    "detail": "declined, as it should"
+   },
+   "faults": [
+    {
+     "key": "answer_unanswerable",
+     "label": "Make up an answer instead of declining",
+     "answer": "FINAL ANSWER: 1,234 million USD",
+     "citations": [],
+     "passed": false,
+     "failures": [
+      "missed_refusal"
+     ],
+     "detail": "answered a question that cannot be answered from the sources"
+    }
+   ]
+  }
+ ]
+}
